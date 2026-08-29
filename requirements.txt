@@ -1,0 +1,2 @@
+# Este projeto utiliza apenas bibliotecas padrão do Python.
+# Tkinter acompanha a instalação padrão do Python no Windows.
